@@ -1,14 +1,14 @@
 {
-    "latest_version": "1.0.74",
-    "minimum_version": "1.0.74",
-    "download_url": "https://github.com/iuwoca/zhaocai-updates/releases/download/v1.0.74/zhaocai_shell.exe",
+    "latest_version": "1.0.75",
+    "minimum_version": "1.0.75",
+    "download_url": "https://github.com/iuwoca/zhaocai-updates/releases/download/v1.0.75/zhaocai_shell.exe",
     "download_urls": [
-        "https://github.com/iuwoca/zhaocai-updates/releases/download/v1.0.74/zhaocai_shell.exe"
+        "https://github.com/iuwoca/zhaocai-updates/releases/download/v1.0.75/zhaocai_shell.exe"
     ],
-    "github_download_url": "https://github.com/iuwoca/zhaocai-updates/releases/download/v1.0.74/zhaocai_shell.exe",
-    "fallback_download_url": "https://github.com/iuwoca/zhaocai-updates/releases/download/v1.0.74/zhaocai_shell.exe",
-    "sha256": "b55e9fcd6dc0804a79135b6028c7681b02c89fb59b720390f0f9bfccf19dcc91",
-    "release_url": "https://github.com/iuwoca/zhaocai-updates/releases/tag/v1.0.74",
+    "github_download_url": "https://github.com/iuwoca/zhaocai-updates/releases/download/v1.0.75/zhaocai_shell.exe",
+    "fallback_download_url": "https://github.com/iuwoca/zhaocai-updates/releases/download/v1.0.75/zhaocai_shell.exe",
+    "sha256": "df4c9c767085475a74bca8fe3cc2194f0ab80edda8561d50c5d39ace8569f435",
+    "release_url": "https://github.com/iuwoca/zhaocai-updates/releases/tag/v1.0.75",
     "title": "招财系统版本更新",
-    "message": "已发布 1.0.74：新增导出到飞书电子表格，保留 Excel 表头和内容；Windows、Mac 安装包内置飞书 CLI，首次使用无需另行下载，扫码绑定后即可导出。"
+    "message": "已发布 1.0.75：集星新增稿均千次曝光GMV、稿均点赞数、优势带货品类占比、优势品类带货客单价（第一）和当前城市占比；支持数据保存、Excel及飞书导出。"
 }
